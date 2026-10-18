@@ -2,6 +2,8 @@
 
 Write chord progressions bar by bar in Obsidian and hear them back.
 
+![Chord Bars: playing a progression, transposing it, and finding a chord with the piano](./assets/demo.gif)
+
 Chord Bars turns a ```` ```chords ```` code block into an interactive chord chart: bars laid out four per line, sections, repeats, and a toolbar to play, loop, transpose and change the tempo. A built-in piano finds the name of the chord you play and adds it to the progression.
 
 ## Writing chords
